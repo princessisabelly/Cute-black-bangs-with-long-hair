@@ -1,0 +1,7 @@
+echo "# Cute-black-bangs-with-long-hair" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/princessisabelly/Cute-black-bangs-with-long-hair.git
+git push -u origin main
